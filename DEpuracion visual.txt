@@ -1,0 +1,83 @@
+técnica de gran utilidad cuando tenemos algún comportamiento erroneo de nuestro proyecto y necesitamos encontrar la causa y resolver el problema.
+
+Ocupamos brakePoint.
+
+para debugear.f10/f11
+
+ahora para depurar al inicial el programa aparece una ventana , la cual te puede dar 3 opciones.
+
+automatico: el cual lo que realiza es mostrar las varibales mediente se va ejecutando el programa. básicamente te muestra la variable miestras corres el programa seria linea por linea. 
+
+variables locales: te aparece en el alcanze todas las varibales del método que estas ejecutando.
+
+inpecicion 1 : esta en vez de mostrar la que es linea por linea o las variables al alcance del método muestra las que tu quieras ver , para que funione es ala variable boton derecho y agregar inpeccion , también puedes editar los valores en la variables , de la misma forma.
+
+
+
+pila de llamadas : ve e Depurar -> Ventanas ->pila de llamadas _ muestra los pasos que sigue el programa , y puedes seguir por ellas . ósea por los lados que paso.
+
+
+
+
+comentar cliente en app.config
+
+
+
+2 parte
+
+setap donde se intala la aplicacccion.
+click en sima 
+carpeta aplication folder 
+cargar datos 
+add
+resultado del proyecto principal 
+add archivo icono gba 
+
+
+
+
+2 paso 
+_________________
+
+se colocas sobre setup ( después en la parte superior clikeas editor del  sistema archivos. )
+
+después de eso te abrirá una pantallita , en este te metes en Application Folder.
+eliminas todo lo que tiene dentro y después te colocas encima de Application Folder,
+le haces click derecho y en add resultados del proyecto y después archivo y subes el icono 
+
+después clickeas Setup click derecho recopilar. 
+
+
+targetPlatafform (x64)
+
+
+se revisan los datos en propiedades y el mas importante es este.
+
+lo complias y lo cargas , 
+
+también en realis 
+
+
+prueba 
+
+conectados ala vpn 
+
+
+nos paramos en el form 
+
+
+(power bi todas)
+
+
+cuando se ejecuta el form 
+
+
+en invoke tiene que pasar para a bajo todos los invoque tienen que tener un break , y el que sigue 
+
+encima generla y te dice que tiene 
+
+
+
+
+
+	

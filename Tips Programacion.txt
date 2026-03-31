@@ -1,0 +1,9 @@
+Un Array tiene un tamaño fijo. Es más simple y rápido, ideal cuando la cantidad de datos no cambia.
+Una Lista (List) es dinámica. Puede crecer o reducirse, ofreciendo mayor flexibilidad para manejar datos variables.
+
+Elegir mal la estructura genera problemas. Usar arrays cuando el tamaño cambia o no aprovechar listas cuando se necesita flexibilidad complica el código y reduce la mantenibilidad.
+
+Ejemplos en backend
+
+Array → configuraciones fijas
+List → usuarios, resultados, registros

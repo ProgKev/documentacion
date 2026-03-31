@@ -1,0 +1,25 @@
+Qué revisar antes de escalar un ticket a nivel 2 o nivel 3?
+(La mentalidad correcta de soporte)
+Escalar no es rendirse.
+ Pero escalar sin revisar sí es un problema.
+Antes de pasar un ticket a nivel 2 o 3, pregúntate esto 👇
+🔍 1. ¿Revisé los logs?
+ No es intuición, es evidencia.
+ Un error sin log es solo una sospecha.
+🔌 2. ¿Verifiqué lo obvio?
+ Cables, energía, red, credenciales, permisos.
+ Lo simple falla más de lo que creemos.
+🗣️ 3. ¿Pregunté lo necesario al usuario?
+ “¿Qué intentabas hacer?”
+ “¿Desde cuándo pasa?”
+ “¿Qué cambió antes del error?”
+ (Estas preguntas ahorran horas).
+🧪 4. ¿Intenté reproducir el problema?
+ Una prueba vale más que mil suposiciones.
+📌 5. ¿Escalo con contexto o solo con urgencia?
+ Escalar bien es pasar información clara, no solo decir “no funciona”.
+💡 Regla de oro en IT:
+ 👉 Escucha primero. Analiza después. Escala solo cuando tenga sentido.
+Eso no solo mejora los tiempos…
+ mejora al equipo completo.
+💬 
